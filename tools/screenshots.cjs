@@ -1,4 +1,4 @@
-// Takes fresh screenshots of the demo site and of the home page.
+// Takes preview screenshots of the home page.
 // Usage: node tools/screenshots.cjs <output-folder-for-previews>
 const { chromium } = require('playwright');
 const http = require('http');
@@ -36,8 +36,6 @@ server.listen(0, async () => {
     console.log(path.basename(file), 'sideways overflow:', overflow, 'missing files:', problems);
     await page.close();
   }
-  await shoot('demo/ironside/', { width: 390, height: 750 }, 2, path.join(root, 'images/ironside-phone.png'));
-  await shoot('demo/ironside/', { width: 1280, height: 800 }, 1.25, path.join(root, 'images/ironside-desktop.png'));
   await shoot('', { width: 390, height: 844 }, 2, path.join(out, 'home-phone.png'), true);
   await shoot('', { width: 1366, height: 850 }, 1, path.join(out, 'home-desktop.png'), true);
   await shoot('', { width: 390, height: 844 }, 2, path.join(out, 'home-phone-first-screen.png'));
