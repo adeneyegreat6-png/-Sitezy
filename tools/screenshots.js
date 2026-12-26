@@ -7,7 +7,7 @@ const path = require('path');
 
 const root = path.join(__dirname, '..', 'site');
 const out = process.argv[2] || '.';
-const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.png': 'image/png', '.woff2': 'font/woff2' };
+const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.png': 'image/png', '.webp': 'image/webp', '.woff2': 'font/woff2' };
 
 const server = http.createServer((req, res) => {
   let file = path.join(root, decodeURIComponent(req.url.split('?')[0]));
