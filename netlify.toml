@@ -1,2 +1,10 @@
 [build]
   publish = "site"
+  functions = "netlify/functions"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Content-Security-Policy = "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-src https://cal.com https://app.cal.com https://cal.eu; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"

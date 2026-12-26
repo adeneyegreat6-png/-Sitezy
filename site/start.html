@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Start your website | Sitezy</title>
+  <meta name="description" content="Tell me about your business and book a 20-minute call. Your homepage preview is free.">
+  <link rel="icon" href="images/icon.png">
+  <link rel="apple-touch-icon" href="images/icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html"><img src="images/logo.webp" width="900" height="236" alt="Sitezy. Your shop window, online. Home page"></a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="examples.html">Examples</a></li>
+          <li><a href="prices.html">Prices</a></li>
+          <li><a href="start.html" aria-current="page">Start your website</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="form-page">
+      <div class="wrap narrow">
+        <noscript><p class="todo">This form needs JavaScript. Please switch it on in your browser settings, then reload the page.</p></noscript>
+
+        <form id="enquiry" novalidate hidden>
+          <h1>Get my free preview</h1>
+          <p id="count" class="count" aria-live="polite"></p>
+          <progress id="progress" max="7" value="1" aria-labelledby="count"></progress>
+          <div id="steps"></div>
+          <div class="trap" aria-hidden="true">
+            <label for="leave_blank">Leave this box empty</label>
+            <input id="leave_blank" name="leave_blank" tabindex="-1" autocomplete="off">
+          </div>
+          <p id="send-error" class="error" role="alert"></p>
+          <div class="nav-buttons">
+            <button type="button" id="back" class="secondary">Back</button>
+            <button type="submit" id="next" class="button">Next</button>
+          </div>
+        </form>
+
+        <div id="done" hidden>
+          <h1 id="done-title" tabindex="-1">Got it. Now pick a time to talk</h1>
+          <p id="done-text"></p>
+          <div id="calendar"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>Sitezy</strong>, web design in Gloucester, UK.</p>
+      <p><a href="privacy.html">Privacy notice</a></p>
+    </div>
+  </footer>
+  <script type="module" src="js/start.js"></script>
+</body>
+</html>

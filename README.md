@@ -2,11 +2,12 @@
 
 The website for Sitezy, web design in Gloucester.
 
-- `site/` is the website itself. This is the folder Netlify will publish.
-- `site/demo/ironside/` is the Ironside Barber demo project (a made-up business).
-- `tools/screenshots.js` retakes the screenshots.
+**To put it online, follow [docs/SETUP.md](docs/SETUP.md).**
 
-## Status
-
-Home page only, waiting for feedback. The Examples, Prices, Start your website and
-Privacy notice pages are not built yet, so those links lead nowhere for now.
+| Folder or file | What it is |
+|---|---|
+| `site/` | The website pages, styles and pictures |
+| `site/config.json` | Your Cal.com booking link |
+| `site/js/options.mjs` | The choices shown on the form |
+| `netlify/` | Server code: saves enquiries and sends emails |
+| `supabase/schema.sql` | The database table and its security |

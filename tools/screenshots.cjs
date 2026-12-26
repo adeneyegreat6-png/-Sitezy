@@ -1,5 +1,5 @@
 // Takes fresh screenshots of the demo site and of the home page.
-// Usage: node tools/screenshots.js <output-folder-for-previews>
+// Usage: node tools/screenshots.cjs <output-folder-for-previews>
 const { chromium } = require('playwright');
 const http = require('http');
 const fs = require('fs');
