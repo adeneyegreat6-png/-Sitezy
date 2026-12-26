@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Ironside Barber (demo project by Sitezy)</title>
+  <style>
+    @font-face { font-family: "Archivo"; src: url("../../fonts/archivo-latin-standard-normal.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Archivo", sans-serif; background: #f3ede2; color: #1d1b19; line-height: 1.5; }
+    .demo { background: #1d1b19; color: #fff; text-align: center; font-size: .8rem; padding: .35rem; }
+    .demo a { color: #fff; }
+    header { background: #183a2d; color: #f3ede2; padding: 2.25rem 1.25rem; }
+    .in { max-width: 64rem; margin: 0 auto; }
+    h1 { font-size: clamp(3.5rem, 15vw, 8rem); line-height: .86; margin: 0 0 1rem; text-transform: uppercase; font-stretch: 65%; font-weight: 900; }
+    .pole { height: 14px; background: repeating-linear-gradient(-45deg, #b23a2b 0 14px, #f3ede2 14px 28px, #24476b 28px 42px, #f3ede2 42px 56px); }
+    a.call { display: inline-block; background: #b23a2b; color: #fff; padding: .85rem 1.4rem; font-weight: 800; text-decoration: none; }
+    main { padding: 1.75rem 1.25rem; }
+    main .in { display: grid; gap: 2rem; }
+    h2 { font-stretch: 70%; text-transform: uppercase; font-size: 2rem; margin: 0 0 .5rem; border-bottom: 3px solid #1d1b19; }
+    dl { margin: 0; }
+    dl div { display: flex; justify-content: space-between; gap: 1rem; padding: .55rem 0; border-bottom: 1px dotted #1d1b19; }
+    dd { margin: 0; font-weight: 800; white-space: nowrap; }
+    @media (min-width: 48rem) { main .in { grid-template-columns: 1fr 1fr; gap: 3rem; } }
+  </style>
+</head>
+<body>
+  <div class="demo">Demo project by <a href="../../index.html">Sitezy</a>. Not a real business.</div>
+  <header>
+    <div class="in">
+      <h1>Ironside<br>Barber</h1>
+      <p>Haircuts and beard trims in Gloucester. Walk in or ring ahead.</p>
+      <a class="call" href="tel:+441632960123">Call 01632 960123</a>
+    </div>
+  </header>
+  <div class="pole" aria-hidden="true"></div>
+  <main>
+    <div class="in">
+      <section aria-labelledby="p">
+        <h2 id="p">Prices</h2>
+        <dl>
+          <div><dt>Haircut</dt><dd>£16</dd></div>
+          <div><dt>Skin fade</dt><dd>£19</dd></div>
+          <div><dt>Beard trim</dt><dd>£10</dd></div>
+          <div><dt>Haircut and beard</dt><dd>£24</dd></div>
+          <div><dt>Under 12s</dt><dd>£12</dd></div>
+        </dl>
+      </section>
+      <section aria-labelledby="h">
+        <h2 id="h">Opening hours</h2>
+        <dl>
+          <div><dt>Monday</dt><dd>Closed</dd></div>
+          <div><dt>Tuesday to Friday</dt><dd>9am to 6pm</dd></div>
+          <div><dt>Saturday</dt><dd>8am to 4pm</dd></div>
+          <div><dt>Sunday</dt><dd>Closed</dd></div>
+        </dl>
+        <p>12 Example Street, Gloucester (made-up address)</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
